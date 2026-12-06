@@ -122,6 +122,55 @@ export const SPECIES: Species[] = [
     scientific_name: "Marmota flaviventris",
     family: "Sciuridae",
   },
+
+  // --- Added for BREC's Baton Rouge Zoo (no custom art yet) ---
+  // Common names follow brzoo.org/animals. That site gives no scientific
+  // names, so these are the standard binomials. One "Tiger" entry covers the
+  // zoo's Sumatran and Malayan tigers, which can't be told apart in a photo.
+  { id: "tiger", common_name: "Tiger", scientific_name: "Panthera tigris", family: "Felidae" },
+  { id: "jaguar", common_name: "Jaguar", scientific_name: "Panthera onca", family: "Felidae" },
+  { id: "cheetah", common_name: "Cheetah", scientific_name: "Acinonyx jubatus", family: "Felidae" },
+  { id: "siamang", common_name: "Siamang", scientific_name: "Symphalangus syndactylus", family: "Hylobatidae" },
+  {
+    id: "reticulated_giraffe",
+    common_name: "Reticulated Giraffe",
+    scientific_name: "Giraffa camelopardalis reticulata",
+    family: "Giraffidae",
+  },
+  {
+    id: "eastern_black_rhinoceros",
+    common_name: "Eastern Black Rhinoceros",
+    scientific_name: "Diceros bicornis michaeli",
+    family: "Rhinocerotidae",
+  },
+  {
+    id: "indian_rhinoceros",
+    common_name: "Indian Rhinoceros",
+    scientific_name: "Rhinoceros unicornis",
+    family: "Rhinocerotidae",
+  },
+  {
+    id: "pygmy_hippopotamus",
+    common_name: "Pygmy Hippopotamus",
+    scientific_name: "Choeropsis liberiensis",
+    family: "Hippopotamidae",
+  },
+  { id: "plains_zebra", common_name: "Plains Zebra", scientific_name: "Equus quagga", family: "Equidae" },
+  { id: "red_kangaroo", common_name: "Red Kangaroo", scientific_name: "Osphranter rufus", family: "Macropodidae" },
+  { id: "river_otter", common_name: "River Otter", scientific_name: "Lontra canadensis", family: "Mustelidae" },
+  {
+    id: "galapagos_tortoise",
+    common_name: "Galapagos Tortoise",
+    scientific_name: "Chelonoidis niger",
+    family: "Testudinidae",
+  },
+  { id: "bald_eagle", common_name: "Bald Eagle", scientific_name: "Haliaeetus leucocephalus", family: "Accipitridae" },
+  {
+    id: "chilean_flamingo",
+    common_name: "Chilean Flamingo",
+    scientific_name: "Phoenicopterus chilensis",
+    family: "Phoenicopteridae",
+  },
 ];
 
 export function getSpeciesById(id: string): Species | undefined {
