@@ -68,7 +68,7 @@ flowchart LR
 You'll need Node.js and an iOS or Android simulator or phone.
 
 ```sh
-npm install
+npm install --legacy-peer-deps   # required for now: jest-expo wants a newer @react-native/jest-preset than react-native 0.86.2 pins
 cp .env.example .env     # point EXPO_PUBLIC_IDENTIFY_URL at your Worker
 npx expo start
 npm run typecheck && npm test
