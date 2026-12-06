@@ -1,9 +1,10 @@
 import type { Park, ParkEntry, Species } from "../types";
 import { getSpeciesById } from "../species";
+import { BATON_ROUGE_ZOO } from "./baton_rouge_zoo";
 import { BIG_BEND } from "./big_bend";
 import { YELLOWSTONE } from "./yellowstone";
 
-export const PARKS: Park[] = [BIG_BEND, YELLOWSTONE];
+export const PARKS: Park[] = [BIG_BEND, YELLOWSTONE, BATON_ROUGE_ZOO];
 
 /** Park assumed for catches saved before multi-park support. */
 export const LEGACY_PARK_ID = BIG_BEND.id;
