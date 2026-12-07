@@ -9,7 +9,7 @@ it's a live animal (vs. a screen, print, or toy), and returns JSON.
 ## Run locally
 
 ```sh
-npm install
+npm ci
 cp .dev.vars.example .dev.vars   # fill in ANTHROPIC_API_KEY and an APP_TOKEN
 npm run dev                      # http://localhost:8787/identify
 ```
