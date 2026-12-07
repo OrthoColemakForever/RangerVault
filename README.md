@@ -65,13 +65,24 @@ flowchart LR
 
 ## Run it yourself
 
-You'll need Node.js and an iOS or Android simulator or phone.
+You'll need Node.js 24 (see `.nvmrc`) and an iOS or Android simulator or phone.
 
 ```sh
-npm install
+npm ci                   # installs exactly what package-lock.json lists
 cp .env.example .env     # point EXPO_PUBLIC_IDENTIFY_URL at your Worker
 npx expo start
 npm run typecheck && npm test
 ```
 
 To set up the Worker, with your own Anthropic API key and app token, see [`proxy/README.md`](proxy/README.md).
+
+### Changing dependencies
+
+Versions are pinned exactly, and `.npmrc` keeps new ones exact. To keep the app on versions Expo has tested together:
+
+- Add or update an Expo or React Native package with `npx expo install <package>`, not `npm install`.
+- After moving to a new Expo SDK, run `npx expo install --fix`.
+- Use `npm install` only when you mean to change `package-lock.json`, and commit the lockfile with it.
+
+Every push and pull request runs a check (`.github/workflows/check.yml`): a clean install, typecheck, tests, Expo's
+version check and an `app.json` check.
